@@ -1,0 +1,111 @@
+@import '../common/abstract';
+
+.form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.form__email {
+  width: 335px;
+  height: 56px;
+  background-color: transparent;
+  border: 2px solid $color-light;
+  border-radius: 8px;
+  padding: 0 17px;
+
+  margin-bottom: 8px;
+
+  @extend %font-inter-medium;
+  @include font($font10, #{$font12 / $font10}, 500, normal);
+  color: $color-light;
+
+  &:focus {
+    outline: none;
+  }
+
+  &::placeholder {
+    color: $color-white-rgba;
+  }
+
+  @media screen and (min-width: $tablet) {
+    width: 600px;
+  }
+
+  @media screen and (min-width: $laptop) {
+    width: 450px;
+  }
+}
+
+.form__textarea {
+  width: 334px;
+  height: 240px;
+  background-color: transparent;
+  border: 2px solid $color-light;
+  border-radius: 8px;
+  padding: 16px 17px;
+  margin-bottom: 12px;
+
+  @extend %font-inter-medium;
+  @include font($font10, #{$font12 / $font10}, 500, normal);
+  color: $color-light;
+
+  resize: none;
+
+  &:focus {
+    outline: none;
+  }
+
+  &::placeholder {
+    color: $color-white-rgba;
+  }
+
+  @media screen and (min-width: $tablet) {
+    width: 600px;
+  }
+
+  @media screen and (min-width: $laptop) {
+    width: 450px;
+    height: 119px;
+  }
+}
+
+.button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.button__send {
+  width: 263px;
+  height: 48px;
+
+  @extend %font-inter-semibold;
+  @include font(($font8 - 1), #{$font9 / ($font8 - 1)}, 600, normal);
+  color: $color-dark-blue;
+
+  background: $color-light;
+  border-radius: 8px;
+  border: 2px solid $color-light;
+
+  cursor: pointer;
+  transition: 700ms;
+
+  &:hover {
+    transition: 700ms;
+    background-color: $color-dark-blue;
+    color: $color-light;
+  }
+  @media screen and (min-width: $tablet) {
+    height: 60px;
+
+    @include font($font10, #{$font12 / $font10}, 600, normal);
+  }
+}

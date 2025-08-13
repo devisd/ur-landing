@@ -1,0 +1,15 @@
+@import '../../../common/abstract';
+
+.process__list {
+  @media screen and (min-width: $mobile) {
+    display: none;
+  }
+  @media screen and (min-width: ($laptop - 1)) {
+    display: none;
+  }
+  @media screen and (min-width: ($laptop )) {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+}

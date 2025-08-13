@@ -1,0 +1,108 @@
+@import './../../common/abstract';
+
+.description {
+  padding: 0 22px 0 21px;
+  margin-top: 10px;
+}
+
+.title {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-bottom: 4px;
+
+  .title__gray {
+    @extend %font-inter-bold;
+    @include font($font10, #{$font12 / $font10}, 700, normal);
+    letter-spacing: -0.06em;
+    color: $color-dark-dark-rgba;
+    margin-right: 10px;
+    @media screen and (min-width: $laptop) {
+      @include font($font16, #{$font18 / $font16}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font(
+        ($font19 - 4),
+        #{($font19 + 4) / ($font19 - 4)},
+        600,
+        normal
+      );
+    }
+  }
+
+  .title__blue {
+    @extend %font-inter-bold;
+    @include font($font10, #{$font12 / $font10}, 700, normal);
+    letter-spacing: -0.06em;
+    color: $color-dark-blue;
+
+    @media screen and (min-width: $laptop) {
+      @include font($font16, #{$font18 / $font16}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font(
+        ($font19 - 4),
+        #{($font19 + 4) / ($font19 - 4)},
+        600,
+        normal
+      );
+    }
+  }
+
+  .title__icon {
+    width: 17px;
+    height: 17px;
+    margin-left: 8px;
+
+    @media screen and (min-width: $laptop) {
+      width: 26px;
+      height: 26px;
+      margin-left: 12px;
+    }
+
+    @media screen and (min-width: $desktop) {
+      width: 32px;
+      height: 32px;
+      margin-left: 16px;
+    }
+  }
+}
+
+.subtitle {
+  @extend %font-inter-semibold;
+  @include font(($font7 - 1), #{$font8 / ($font7 - 1)}, 600, normal);
+  color: $color-primary;
+  margin-bottom: 20px;
+
+  @media screen and (min-width: $laptop) {
+    @include font($font8, #{$font10 / $font8}, 600, normal);
+    margin-bottom: 28px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    @include font($font10, #{$font12 / $font10}, 600, normal);
+    margin-bottom: 40px;
+  }
+}
+
+.description__text {
+  @extend %font-inter-regular;
+  @include font($font7, #{($font8 + 1) / $font7}, 400, normal);
+  color: $color-primary;
+
+  @media screen and (max-width: ($tablet - 1)) {
+    width: 323px;
+  }
+  @media screen and (min-width: $desktop) {
+    @include font($font7, #{($font8 + 1) / $font7}, 500, normal);
+  }
+
+  @media screen and (min-width: $desktop) {
+    @include font($font8, #{($font9 + 1) / $font8}, 500, normal);
+  }
+}

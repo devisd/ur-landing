@@ -1,0 +1,211 @@
+@import './../common/abstract';
+
+.advertisement {
+  position: relative;
+  height: 285px;
+  background-color: $color-light;
+  overflow: hidden;
+
+  @media screen and (max-width: $tablet) {
+    z-index: -1;
+  }
+}
+
+.advertisement__author {
+  position: absolute;
+  top: 20%;
+  left: 8%;
+
+  display: block;
+
+  width: 563px;
+  height: 248px;
+
+  -webkit-box-shadow: 0px 20px 10px $color-gray-rgba,
+    0px 20px 78px $box-shadow-first;
+  box-shadow: 0px 20px 10px $color-gray-rgba, 0px 20px 78px $box-shadow-first;
+  border-radius: 14px;
+
+  cursor: pointer;
+  @extend %transition;
+
+  @media screen and (min-width: $tablet) {
+    left: 5%;
+  }
+
+  @media screen and (min-width: $laptop) {
+    left: 4%;
+  }
+
+  @media screen and (min-width: $desktop) {
+    top: 12.5%;
+    left: 3%;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  &:hover {
+    -webkit-transform: scale(1.01);
+    -ms-transform: scale(1.01);
+    transform: scale(1.01);
+    @extend %transition;
+  }
+}
+
+.advertisement__tt {
+  position: absolute;
+  top: 37%;
+  left: 25%;
+
+  display: block;
+  width: 506px;
+  height: auto;
+
+  -webkit-box-shadow: 0px 20px 10px $color-gray-rgba,
+    0px 20px 78px $box-shadow-first;
+  box-shadow: 0px 20px 10px $color-gray-rgba, 0px 20px 78px $box-shadow-first;
+  border-radius: 14px;
+
+  cursor: pointer;
+  @extend %transition;
+
+  @media screen and (min-width: $tablet) {
+    top: 34%;
+    left: 22%;
+  }
+
+  @media screen and (min-width: $laptop) {
+    top: 36%;
+    left: 24%;
+  }
+
+  @media screen and (min-width: $desktop) {
+    top: 22%;
+    left: 41.5%;
+  }
+
+  &:hover {
+    -webkit-transform: scale(1.01);
+    -ms-transform: scale(1.01);
+    transform: scale(1.01);
+    @extend %transition;
+  }
+}
+
+.advertisement__abra {
+  position: absolute;
+
+  display: none;
+
+  width: 132px;
+  height: auto;
+
+  -webkit-box-shadow: 0px 20px 10px $color-gray-rgba,
+    0px 20px 78px $box-shadow-first;
+  box-shadow: 0px 20px 10px $color-gray-rgba, 0px 20px 78px $box-shadow-first;
+  border-radius: 12px;
+
+  cursor: pointer;
+  @extend %transition;
+
+  @media screen and (min-width: $laptop) {
+    display: block;
+    top: 40%;
+    right: 20%;
+  }
+
+  @media screen and (min-width: $desktop) {
+    top: 30%;
+    right: 15%;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  &:hover {
+    -webkit-transform: scale(1.01);
+    -ms-transform: scale(1.01);
+    transform: scale(1.01);
+    @extend %transition;
+  }
+}
+
+.button {
+  position: absolute;
+  top: 50%;
+  right: 8%;
+  text-decoration: none;
+  color: $color-primary;
+
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+
+  width: 132px;
+  height: 286px;
+
+  background-color: $color-light;
+  -webkit-box-shadow: 0px 20px 10px $color-gray-rgba,
+    0px 20px 78px $box-shadow-first;
+  box-shadow: 0px 20px 10px $color-gray-rgba, 0px 20px 78px $box-shadow-first;
+  border-radius: 12px;
+
+  cursor: pointer;
+  @extend %transition;
+
+  @media screen and (min-width: $tablet) {
+    top: 45%;
+    right: 5%;
+  }
+
+  @media screen and (min-width: $laptop) {
+    top: 40%;
+    right: 5%;
+  }
+
+  @media screen and (min-width: $desktop) {
+    top: 30%;
+    right: 3%;
+  }
+
+  &:hover {
+    -webkit-transform: scale(1.01);
+    -ms-transform: scale(1.01);
+    transform: scale(1.01);
+    @extend %transition;
+  }
+}
+
+.button__title {
+  padding: 43px 42px 12px 40px;
+
+  @extend %font-inter-bold;
+  @include font($font7, #{$font8 / $font7}, 700, normal);
+  text-align: center;
+}
+
+.button__plus {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  font-size: $font10;
+
+  border-radius: 50%;
+  border: 0.5px solid $color-ligth-gray-rgba;
+}

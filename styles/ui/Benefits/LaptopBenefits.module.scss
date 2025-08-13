@@ -1,0 +1,131 @@
+@import '../../../styles/common/abstract';
+
+.laptop__wrapper {
+  @media screen and (min-width: $mobile) {
+    display: none;
+  }
+
+  @media screen and (min-width: $tablet) {
+    display: none;
+  }
+
+  @media screen and (min-width: $laptop) {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+}
+
+.list__card--laptop {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  width: 380px;
+  height: 320px;
+  padding: 20px;
+  background: $color-light-gray;
+  border-radius: 20px;
+  color: $color-primary;
+  margin-right: 10px;
+  cursor: pointer;
+  -webkit-transition-duration: 400ms;
+  -o-transition-duration: 400ms;
+  transition-duration: 400ms;
+
+  &:last-child {
+    margin-right: 0px;
+  }
+
+  &:hover {
+    background: $color-dark-blue;
+    color: $color-light;
+    -webkit-transition-duration: 400ms;
+    -o-transition-duration: 400ms;
+    transition-duration: 400ms;
+  }
+
+  &:hover .list__text--laptop {
+    margin-bottom: 24px;
+  }
+
+  &:hover .list__button--laptop {
+    display: inline-block;
+    -webkit-transition-duration: 400ms;
+    -o-transition-duration: 400ms;
+    transition-duration: 400ms;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 25px;
+    width: 500px;
+    height: 420px;
+
+    &:hover .list__text--laptop {
+      margin-bottom: 50px;
+    }
+  }
+
+  .list__title--laptop {
+    width: 300px;
+    margin-bottom: 50px;
+
+    @extend %font-inter-semibold;
+    @include font($font10, #{$font11 / $font10}, 600, normal);
+
+    text-align: left;
+    letter-spacing: -0.06em;
+
+    @media screen and (min-width: $desktop) {
+      margin-bottom: 60px;
+      @include font($font16, #{$font15 / $font16}, 600, normal);
+    }
+  }
+
+  .list__text--laptop {
+    width: 320px;
+
+    @extend %font-inter-regular;
+    @include font($font7, #{$font8 / $font7}, 400, normal);
+
+    text-align: left;
+    letter-spacing: -0.02em;
+
+    @media screen and (min-width: $laptop) {
+      @include font($font8, #{$font9 / $font8}, 500, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      width: 100%;
+      @include font($font10, #{$font11 / $font10}, 500, normal);
+    }
+  }
+
+  .list__button--laptop {
+    display: none;
+    text-decoration: none;
+    text-align: center;
+    padding: 14px 40px;
+    @extend %font-inter-semibold;
+    @include font($font8, #{$font9 / $font8}, 600, normal);
+    color: $color-light;
+    border-radius: 20px;
+    border: 2px solid $color-light;
+    -webkit-transition-duration: 700ms;
+    -o-transition-duration: 700ms;
+    transition-duration: 700ms;
+
+    &:hover {
+      background-color: $color-dark-white-rgba;
+      -webkit-transition-duration: 700ms;
+      -o-transition-duration: 700ms;
+      transition-duration: 700ms;
+    }
+  }
+}

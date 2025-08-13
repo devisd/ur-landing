@@ -1,0 +1,128 @@
+@import '../../common/abstract';
+
+.results__container {
+  width: 100%;
+  .results__list {
+    width: 100%;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+
+    .myswiper {
+      width: 100%;
+      padding-bottom: 48px;
+
+      @media screen and (min-width: $tablet) {
+        width: 690px;
+      }
+
+      @media screen and (min-width: $laptop) {
+        width: 1040px;
+      }
+
+      @media screen and (min-width: $desktop) {
+        width: 1400px;
+      }
+      .swiperslide {
+        .results__card {
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: flex;
+          -webkit-box-orient: vertical;
+          -webkit-box-direction: normal;
+          -ms-flex-direction: column;
+          flex-direction: column;
+          padding: 24px;
+          width: 335px;
+          height: 288px;
+          border: 2px solid $color-middle-light-rgba;
+          border-radius: 20px;
+          margin-bottom: 48px;
+
+          @media screen and (min-width: $desktop) {
+            width: 449px;
+            height: 268px;
+          }
+
+          .wrapper {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+            margin-bottom: 24px;
+
+            .image__wrapper {
+              margin-right: 16px;
+            }
+
+            .results__username {
+              @extend %font-inter-semibold;
+              @include font(
+                #{$font8 - 1},
+                #{$font9 / ($font8 - 1)},
+                600,
+                normal
+              );
+
+              letter-spacing: -0.02em;
+              color: $color-primary;
+
+              @media screen and (min-width: $desktop) {
+                @include font($font10, #{$font11 / $font10}, 600, normal);
+              }
+            }
+
+            .results__position {
+              @extend %font-inter-semibold;
+              @include font(
+                #{$font7 - 1},
+                #{$font8 / ($font7 - 1)},
+                600,
+                normal
+              );
+
+              letter-spacing: -0.02em;
+              color: $color-red;
+
+              @media screen and (min-width: $desktop) {
+                @include font($font8, #{$font9 / $font8}, 600, normal);
+              }
+            }
+          }
+
+          .results__text {
+            @extend %font-inter-medium;
+            @include font($font8, #{$font9 / $font8}, 500, normal);
+
+            letter-spacing: -0.04em;
+            color: $color-primary;
+
+            @media screen and (min-width: $desktop) {
+              @include font($font8, #{$font9 / $font8}, 500, normal);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.swiper-pagination {
+  position: relative !important;
+  bottom: 0 !important;
+  max-width: 700px;
+  margin: 0 auto;
+
+  span {
+    background: #1abcfe !important;
+  }
+}

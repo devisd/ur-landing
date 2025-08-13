@@ -1,0 +1,84 @@
+@import '../../common/abstract';
+.stack {
+  height: 135px;
+  @media screen and (min-width: $laptop) {
+    height: 202px;
+  }
+  .stack__list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: left;
+    -ms-flex-pack: left;
+    justify-content: left;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    width: 295px;
+    margin-left: auto;
+    margin-right: auto;
+    @media screen and (min-width: $laptop) {
+      margin-left: 0;
+      width: 469px;
+    }
+
+    .stack__item {
+      position: relative;
+      margin-bottom: 10px;
+      &:not(:last-child) {
+        margin-right: 16px;
+      }
+      &:not(:last-child)::after {
+        content: '';
+        display: block;
+        position: absolute;
+        width: 2px;
+        height: 14px;
+        background: $color-dark-blue;
+        top: 2px;
+        right: -9px;
+        -webkit-transform: rotate(10deg);
+        -ms-transform: rotate(10deg);
+        transform: rotate(10deg);
+      }
+      .stack__text {
+        color: $color-dark-blue;
+        @extend %font-inter-bold;
+        @include font(($font8 - 1), #{$font9 / ($font8 - 1)}, 700, normal);
+        @media screen and (min-width: $laptop) {
+          @include font($font9, #{($font11 - 1) / $font9}, 700, normal);
+        }
+      }
+    }
+  }
+  .descr {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    text-align: initial;
+    margin: 0 auto;
+    width: 295px;
+    @media screen and (min-width: $laptop) {
+      margin: 0 auto 0 0;
+      width: 471px;
+    }
+    @media screen and (min-width: $desktop) {
+      width: 619px;
+    }
+    .descr__text {
+      @extend %font-inter-regular;
+      @include font($font7, #{$font9 / $font7}, 400, normal);
+      color: $color-primary;
+      letter-spacing: -0.04em;
+      @media screen and (min-width: $laptop) {
+        @include font($font11, #{$font13 / $font11}, 400, normal);
+      }
+      @media screen and (min-width: $desktop) {
+        @include font($font14, #{$font16 / $font14}, 400, normal);
+      }
+    }
+  }
+}

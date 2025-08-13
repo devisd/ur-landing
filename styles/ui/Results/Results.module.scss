@@ -1,0 +1,55 @@
+@import '../../common/abstract';
+
+.results {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  padding: 0 20px 60px;
+  @extend %transition-slow;
+
+  @media screen and (min-width: $laptop) {
+    padding-top: 30px;
+    padding-bottom: 80px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 200px 20px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+
+  .results__title {
+    display: inline-block;
+    margin-bottom: 46px;
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    letter-spacing: -0.06em;
+    color: $color-primary;
+
+    @media screen and (min-width: $tablet) {
+      text-align: center;
+    }
+
+    @media screen and (min-width: $laptop) {
+      margin-bottom: 80px;
+      @include font($font20, #{$font26 / $font20}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      margin-bottom: 100px;
+    }
+  }
+}

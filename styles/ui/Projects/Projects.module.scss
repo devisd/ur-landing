@@ -1,0 +1,182 @@
+@import './../../common/abstract';
+
+.projects {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  background-color: $color-light;
+  padding-top: 80px;
+}
+
+.heading {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-bottom: 46px;
+
+  @media screen and (min-width: $desktop) {
+    margin-bottom: 100px;
+  }
+}
+
+.heading__title {
+  display: inline-block;
+  @extend %font-inter-semibold;
+  @include font($font18, #{$font19 / $font18}, 600, normal);
+  letter-spacing: -0.06em;
+
+  color: $color-primary;
+
+  margin-right: 45px;
+
+  // @media screen and (min-width: $laptop) {
+  //   @include font($font18, #{($font19 - 4) / $font18}, 600, normal);
+  //   margin-right: 49px;
+  // }
+
+  @media screen and (min-width: $laptop) {
+    @include font($font20, #{($font22 - 3) / $font20}, 600, normal);
+    margin-right: 49px;
+  }
+}
+
+.heading__button {
+  display: inline-block;
+  @extend %font-inter-semibold;
+  @include font(($font7 + 1), #{$font9 / ($font7 + 1)}, 600, normal);
+  letter-spacing: -0.06em;
+  color: $color-primary;
+
+  padding: 8px 22px;
+
+  border: 2px solid $color-primary;
+  border-radius: 52px;
+  -webkit-transition: 700ms;
+  -o-transition: 700ms;
+  transition: 700ms;
+
+  cursor: pointer;
+  &:hover {
+    border: 2px solid $color-light;
+    color: $color-light;
+    background-color: $color-primary;
+    -webkit-transition: 700ms;
+    -o-transition: 700ms;
+    transition: 700ms;
+  }
+  @media screen and (min-width: $desktop) {
+    @include font($font8, #{($font10 - 1) / $font8}, 600, normal);
+  }
+}
+
+.projects__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+
+  @media screen and (min-width: $tablet) {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    padding: 0 30px;
+
+    &:not(:last-child) {
+      margin-bottom: 40px;
+    }
+
+    margin-bottom: 40px;
+  }
+
+  // @media screen and (min-width: $tablet) {
+  //   -webkit-box-orient: horizontal;
+  //   -webkit-box-direction: normal;
+  //   -ms-flex-direction: row;
+  //   flex-direction: row;
+  //   -webkit-box-align: start;
+  //   -ms-flex-align: start;
+  //   align-items: flex-start;
+  //   margin-bottom: 40px;
+  // }
+
+  @media screen and (min-width: $laptop) {
+    padding: 0 40px;
+
+    &:not(:last-child) {
+      margin-bottom: 100px;
+    }
+    // margin-bottom: 100px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    margin-bottom: 100px;
+    padding: 0 84px;
+  }
+}
+
+.projects__image {
+  display: block;
+  width: 334px;
+  height: auto;
+  margin-bottom: 32px;
+
+  -webkit-box-shadow: 0px 4.69761px 9.39522px rgba(0, 0, 0, 0.2),
+    0px 9.39522px 28.1857px rgba(20, 33, 60, 0.2);
+  box-shadow: 0px 4.69761px 9.39522px rgba(0, 0, 0, 0.2),
+    0px 9.39522px 28.1857px rgba(20, 33, 60, 0.2);
+
+  border: 1px solid $box-shadow-third;
+  border-radius: 14px;
+
+  @media screen and (min-width: $tablet) {
+    width: 380px;
+    margin: 0 20px 0 0;
+  }
+
+  @media screen and (min-width: $laptop) {
+    width: 550px;
+    margin: 0 100px 0 0;
+  }
+
+  @media screen and (min-width: $desktop) {
+    width: 711px;
+    margin: 0 194px 0 0;
+
+    &:first-child {
+      margin: 0 204px 0 0;
+    }
+  }
+}
+
+.projects__border {
+  border: 0.5px solid $box-shadow-second;
+  width: 335px;
+  margin: 40px 0;
+
+  @media screen and (min-width: $tablet) {
+    display: none;
+  }
+}

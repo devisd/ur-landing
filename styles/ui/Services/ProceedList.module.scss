@@ -1,0 +1,112 @@
+@import './../../common/abstract';
+
+.proceed-info {
+  @media screen and (min-width: $desktop) {
+    width: 1240px;
+  }
+
+  .blue__section {
+    margin-bottom: 181px;
+    margin-top: 37px;
+    
+    justify-content: space-between;
+    @media screen and (min-width: $laptop) {
+      margin-bottom: 317px;
+      margin-top: 0;
+      margin-left: 231px;
+      justify-content: flex-start;
+    }
+    .blue__right {
+      width: 217px;
+      margin-top: 28px;
+      @media screen and (min-width: $laptop) {
+        margin-left: 98px;
+        margin-top: 36px;
+        width: 436px;
+      }
+    }
+  }
+  .red__section {
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    margin-bottom: 70px;
+    @media screen and (min-width: $laptop) {
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: flex-end;
+      margin-bottom: 190px;
+      margin-right: 112px;
+    }
+
+    .red__circle {
+      margin-bottom: 95px;
+      margin-right: 35px;
+      @media screen and (min-width: $laptop) {
+        margin-top: -82px;
+        margin-right: 40px;
+        margin-bottom: 0px;
+      }
+    }
+    .red__right {
+      width: 332px;
+      @media screen and (min-width: $laptop) {
+        width: 521px;
+      }
+    }
+  }
+  .green__section {
+    flex-direction: column;
+    margin-bottom: 83px;
+    @media screen and (min-width: $laptop) {
+      flex-direction: row;
+      justify-content: start;
+      margin-bottom: 281px;
+      margin-left: 159px;
+    }
+    .green__circle {
+      top: 20px;
+      left: -20px;
+      @media screen and (min-width: $laptop) {
+        top: -55px;
+        left: -29px;
+      }
+    }
+    .green__right {
+      width: 244px;
+      margin-left: auto;
+      @media screen and (min-width: $laptop) {
+        width: 521px;
+        margin-left: 98px;
+        margin-top: 21px;
+      }
+    }
+  }
+  .yellow__section {
+    flex-direction: column;
+    align-items: center;
+    @media screen and (min-width: $laptop) {
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: flex-start;
+      margin-right: 82px;
+    }
+    .yellow__circle {
+      margin-bottom: 38px;
+      margin-left: auto;
+      margin-right: 23px;
+      @media screen and (min-width: $laptop) {
+        margin-right: 35px;
+        top: -54px;
+        left: 0px;
+      }
+    }
+    .yellow__right {
+      width: 244px;
+      @media screen and (min-width: $laptop) {
+        margin-top: 19px;
+        width: 575px;
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+@import '../common/abstract';
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  background-color: transparent;
+  padding: 34px 20px;
+
+  @media screen and (min-width: ($tablet + 1)) {
+    background-color: transparent;
+  }
+
+  .header__logo {
+    width: 72px;
+    height: 23px;
+    z-index: 100;
+    cursor: pointer;
+    display: inline-block;
+    @media screen and (min-width: $laptop) {
+      width: 61px;
+      height: 19px;
+    }
+  }
+  .button {
+    cursor: pointer;
+    display: block;
+    @media screen and (min-width: ($tablet + 1)) {
+      display: none;
+    }
+  }
+  .button__top,
+  .button__bottom {
+    width: 36px;
+    height: 6px;
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    background: $color-light;
+  }
+
+  .button__top {
+    top: 38px;
+    -webkit-transition-duration: 300ms;
+    -o-transition-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  .button__bottom {
+    margin-top: 2px;
+    -webkit-transition-duration: 300ms;
+    -o-transition-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  .button__top--open {
+    top: 43px;
+    -webkit-transform: rotate(-15deg);
+    -ms-transform: rotate(-15deg);
+    transform: rotate(-15deg);
+  }
+  .button__bottom--open {
+    margin-top: -3px;
+    -webkit-transform: rotate(15deg);
+    -ms-transform: rotate(15deg);
+    transform: rotate(15deg);
+  }
+}

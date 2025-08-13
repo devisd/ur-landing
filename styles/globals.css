@@ -1,0 +1,91 @@
+:root {
+  --max-width: 1600px;
+  --font-mono: ui-monospace, Menlo, Monaco, 'Cascadia Mono', 'Segoe UI Mono',
+    'Roboto Mono', 'Oxygen Mono', 'Ubuntu Monospace', 'Source Code Pro',
+    'Fira Mono', 'Droid Sans Mono', 'Courier New', monospace;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+ul,
+li,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section,
+main,
+footer,
+header {
+  display: block;
+}
+
+img {
+  border-style: none;
+}
+
+button {
+  border: none;
+  font: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+/* pagination */
+
+.swiper-initialized {
+  position: static;
+}
+
+.swiper-wrapper {
+  position: static;
+}
+
+/* .swiper-slide {
+  position: static;
+} */
+
+.swiper-pagination {
+ width: 40px;
+ 
+}
+.swiper-pagination-fraction {  
+  position: absolute; 
+ 
+    /* top: 98px;
+    left: 300px; */
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 22px;
+
+
+letter-spacing: -0.06em;
+
+color: rgba(0, 0, 0, 0.4);
+
+}

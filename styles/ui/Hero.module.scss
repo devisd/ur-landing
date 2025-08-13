@@ -1,0 +1,83 @@
+@import '../common/abstract';
+
+.hero {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  width: 100%;
+  background-color: $color-primary;
+  padding: 139px 16px 54px;
+
+  @media screen and (min-width: $laptop) {
+    padding: 176px 16px 60px;
+  }
+
+  .title {
+    margin-bottom: 12px;
+
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+
+    text-align: center;
+    letter-spacing: -0.06em;
+
+    color: $color-light;
+
+    @media screen and (min-width: $laptop) {
+      @include font($font20, #{$font22 / $font20}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font($font22, #{$font23 / $font22}, 600, normal);
+    }
+  }
+
+  .descr {
+    margin-bottom: 46px;
+    text-align: center;
+
+    @extend %font-inter-medium;
+    @include font(#{$font8 - 1}, #{$font9 / ($font8 - 1)}, 500, normal);
+
+    color: $color-light;
+
+    @media screen and (min-width: $laptop) {
+      @include font($font10, #{$font12 / $font10}, 500, normal);
+    }
+  }
+
+  .button {
+    padding: 14px 40px;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid $color-light;
+    border-radius: 52px;
+
+    @extend %font-inter-semibold;
+    @include font($font8, #{($font10 - 1) / $font8}, 600, normal);
+
+    letter-spacing: -0.06em;
+
+    color: $color-light;
+    -webkit-transition-duration: 700ms;
+    -o-transition-duration: 700ms;
+    transition-duration: 700ms;
+
+    &:hover {
+      background-color: $color-dark-white-rgba;
+      -webkit-transition-duration: 700ms;
+      -o-transition-duration: 700ms;
+      transition-duration: 700ms;
+    }
+  }
+}

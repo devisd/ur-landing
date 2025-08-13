@@ -1,0 +1,30 @@
+@import '../../common/abstract';
+
+.nav {
+  .nav__heading {
+    @extend %font-inter-medium;
+    @include font($font8, #{($font10 - 1) / $font8}, 500, normal);
+    color: $color-white-rgba;
+  }
+  .nav__list {
+    .nav__item {
+      margin-top: 12px;
+
+      .nav__link {
+        @extend %font-inter-medium;
+        @include font($font8, #{($font10 - 1) / $font8}, 500, normal);
+        color: $color-light;
+        -webkit-transition: 700ms;
+        -o-transition: 700ms;
+        transition: 700ms;
+
+        &:hover {
+          color: $color-white-rgba;
+          -webkit-transition: 700ms;
+          -o-transition: 700ms;
+          transition: 700ms;
+        }
+      }
+    }
+  }
+}

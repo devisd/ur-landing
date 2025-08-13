@@ -1,0 +1,315 @@
+@import './common/abstract';
+
+.hero {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 156px 16px 81px;
+  width: 100%;
+  background-color: $color-primary;
+
+  @media screen and (min-width: $desktop) {
+    padding: 176px 0 133px 0;
+  }
+
+  .hero__title {
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    text-align: center;
+    letter-spacing: -0.06em;
+
+    color: $color-light;
+
+    @media screen and (min-width: $tablet) {
+      @include font($font20, #{$font21 / $font20}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font($font22, #{$font23 / $font22}, 600, normal);
+    }
+  }
+
+  .hero__description {
+    @extend %font-inter-medium;
+    @include font(($font8 - 1), #{$font9 / ($font8 - 1)}, 500, normal);
+    text-align: center;
+    color: $color-light;
+
+    padding: 0 23px;
+    margin: 0;
+
+    @media screen and (min-width: $tablet) {
+      padding: 0 150px;
+    }
+
+    @media screen and (min-width: $laptop) {
+      padding: 0;
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font($font10, #{$font11 / $font10}, 500, normal);
+      letter-spacing: -0.06em;
+    }
+  }
+
+  .hero__btn {
+    display: none;
+  }
+}
+
+.hero__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mission-title {
+  @extend %font-inter-semibold;
+  @include font($font18, #{$font19 / $font18}, 600, normal);
+  letter-spacing: -0.06em;
+  text-align: center;
+  color: $color-primary;
+
+  padding: 80px 39px;
+
+  @media screen and (min-width: $desktop) {
+    @include font($font20, #{($font22 - 3) / $font20}, 600, normal);
+    padding: 200px 201px 200px 202px;
+  }
+}
+
+.color-container {
+  padding: 0 20px;
+
+  .color-title {
+    padding: 80px 20px;
+    background-color: $color-dark-blue;
+    border-radius: 20px;
+
+    @media screen and (min-width: $desktop) {
+      padding: 80px 274px;
+    }
+  }
+
+  .color-title__text {
+    @extend %font-inter-medium;
+    @include font($font10, #{($font14 - 1) / $font10}, 500, normal);
+    letter-spacing: -0.06em;
+    text-align: center;
+    color: $color-light;
+
+    @media screen and (min-width: $desktop) {
+      @include font($font12, #{($font16 + 1) / $font12}, 500, normal);
+    }
+  }
+}
+
+.team {
+  padding: 80px 20px;
+
+  @media screen and (min-width: $desktop) {
+    padding: 200px 20px;
+  }
+
+  .team__title {
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    letter-spacing: -0.06em;
+    text-align: left;
+    width: 210px;
+    color: $color-primary;
+    margin-bottom: 46px;
+
+    @media screen and (min-width: $tablet) {
+      width: 100%;
+      text-align: center;
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font($font20, #{($font21 + 5) / $font20}, 600, normal);
+    }
+  }
+
+  .team__container {
+    @media screen and (min-width: $desktop) {
+      display: flex;
+      justify-content: center;
+    }
+    .team__list {
+      @media screen and (min-width: $tablet) {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+        -webkit-box-pack: space-evenly;
+        -ms-flex-pack: space-evenly;
+        justify-content: space-evenly;
+      }
+
+      @media screen and (min-width: $desktop) {
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        width: 1560px;
+      }
+    }
+
+    .team__item {
+      margin-bottom: 46px;
+
+      &:nth-child(4) {
+        margin-bottom: 80px;
+
+        @media screen and (min-width: $tablet) {
+          margin: 0;
+        }
+      }
+
+      &:last-child {
+        margin: 0;
+      }
+
+      @media screen and (min-width: $laptop) {
+        margin-bottom: 39px;
+      }
+    }
+    .team__image {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 12px;
+
+      @media screen and (min-width: $tablet) {
+        flex-basis: calc(100% / 4 - 36px);
+        -ms-flex-preferred-size: calc(100% / 4 - 36px);
+      }
+    }
+
+    .team__button {
+      @extend %font-inter-bold;
+      @include font($font10, #{$font12 / $font10}, 700, normal);
+      letter-spacing: -0.06em;
+      color: $color-primary;
+      text-align: center;
+
+      padding: 106px 37px 106px 34px;
+      border: 2px solid $color-primary;
+      border-radius: 24px;
+
+      @media screen and (min-width: $tablet) {
+        @include font($font25, #{$font28 / $font25}, 600, normal);
+        padding: 50px 100px;
+      }
+
+      @media screen and (min-width: $laptop) {
+        @include font($font25, #{$font28 / $font25}, 600, normal);
+        padding: 100px 200px;
+      }
+
+      @media screen and (min-width: $desktop) {
+        @include font($font25, #{$font28 / $font25}, 600, normal);
+        padding: 176px 180px;
+      }
+    }
+  }
+}
+
+.description {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.description__title {
+  @extend %font-inter-semibold;
+  @include font($font8, #{($font8 - 1) / $font8}, 600, normal);
+  letter-spacing: -0.06em;
+  color: $color-dark-blue;
+  margin-bottom: 4px;
+}
+
+.description__name {
+  @extend %font-inter-semibold;
+  @include font($font8, #{($font8 - 1) / $font8}, 600, normal);
+  letter-spacing: -0.06em;
+  color: $color-primary;
+}
+
+.brief {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: left;
+  -ms-flex-align: left;
+  align-items: left;
+
+  @media screen and (min-width: $laptop) {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    padding: 60px 140px 60px 65px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 80px 170px 80px 85px;
+  }
+
+  .brief__heading {
+    @extend %font-inter-semibold;
+    @include font($font17, #{($font18 + 5) / $font17}, 600, normal);
+    letter-spacing: -0.06em;
+    text-align: left;
+    color: $color-light;
+    padding-left: 10px;
+
+    @media screen and (min-width: $tablet) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      text-align: center;
+      padding: 0;
+    }
+
+    @media screen and (min-width: $laptop) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      width: 438px;
+      text-align: left;
+      margin: 0;
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font(($font23 - 1), #{$font27 / ($font23 - 1)}, 600, normal);
+      width: 638px;
+    }
+  }
+
+  .brief__contacts {
+    display: block;
+    text-align: left;
+  }
+}

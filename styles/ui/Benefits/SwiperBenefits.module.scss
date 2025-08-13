@@ -1,0 +1,84 @@
+@import '../../../styles/common/abstract';
+
+.swiper__wrapper {
+  @media screen and (min-width: $laptop) {
+    display: none;
+  }
+}
+
+.list__card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 294px;
+  height: 294px;
+  padding: 20px;
+  background: $color-light-gray;
+  border-radius: 20px;
+  color: $color-primary;
+  cursor: pointer;
+
+  .list__title {
+    margin-bottom: 50px;
+
+    @extend %font-inter-semibold;
+    @include font($font10, #{$font11 / $font10}, 600, normal);
+
+    text-align: left;
+    letter-spacing: -0.06em;
+  }
+
+  .list__bottom {
+    .list__text {
+      width: 247px;
+
+      @extend %font-inter-regular;
+      @include font($font7, #{($font8 / $font7)}, 400, normal);
+
+      text-align: left;
+      letter-spacing: -0.02em;
+    }
+  }
+}
+
+.list__card--active {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 294px;
+  height: 294px;
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: $color-dark-blue;
+  color: $color-light;
+  @extend %font-inter-regular;
+  @include font($font7, #{($font9 / $font7)}, 400, normal);
+  letter-spacing: -0.02em;
+
+  .list__title {
+    margin-bottom: 18px;
+  }
+
+  .list__bottom {
+    .list__text {
+      margin-bottom: 10px;
+    }
+
+    .list__button {
+      @extend %font-inter-semibold;
+      @include font(#{$font8 - 1}, #{$font9 / ($font8 - 1)}, 600, normal);
+      color: $color-light;
+      text-decoration: underline;
+      cursor: pointer;
+      display: none;
+    }
+  }
+}
+
+.swiper-pagination-up {
+  position: absolute !important;
+  top: 95px !important;
+  left: 300px !important;
+}

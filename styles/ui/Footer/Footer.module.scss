@@ -1,0 +1,125 @@
+@import '../../common/abstract';
+
+.footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  background-color: $color-primary;
+  padding: 80px 64px 47px;
+  @media screen and (min-width: ($laptop)) {
+    padding: 86px 156px 28px 99px;
+  }
+  @media screen and (min-width: ($desktop)) {
+    padding: 86px 206px 28px 152px;
+  }
+  .footer__top {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    @media screen and (min-width: ($tablet)) {
+      width: 645px;
+    }
+    @media screen and (min-width: ($laptop)) {
+      width: 100%;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+      flex-direction: row;
+      -webkit-box-align: start;
+      -ms-flex-align: start;
+      align-items: flex-start;
+    }
+    .footer__logo {
+      margin-bottom: 56px;
+
+      @media screen and (min-width: ($tablet)) {
+        margin-bottom: 66px;
+        margin-right: auto;
+      }
+      @media screen and (min-width: ($laptop)) {
+        margin-bottom: 0;
+      }
+      .footer__svg {
+        width: 153px;
+        height: 48px;
+        @media screen and (min-width: ($laptop)) {
+          width: 177px;
+          height: 56px;
+        }
+      }
+    }
+    .footer__wrapper {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      @media screen and (max-width: ($tablet - 1)) {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+      }
+      @media screen and (min-width: ($tablet)) {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+        flex-direction: row;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        width: 100%;
+      }
+      @media screen and (min-width: ($laptop)) {
+        width: 51%;
+      }
+      .footer__left {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        @media screen and (max-width: ($tablet - 1)) {
+          -webkit-box-pack: justify;
+          -ms-flex-pack: justify;
+          justify-content: space-between;
+          margin-bottom: 53px;
+          width: 252px;
+        }
+        @media screen and (min-width: ($tablet)) {
+          width: 70%;
+        }
+        .footer__nav,
+        .footer__social {
+          @media screen and (min-width: ($tablet)) {
+            -webkit-box-flex: 1;
+            -ms-flex: 1;
+            flex: 1;
+          }
+        }
+      }
+    }
+  }
+  .footer__link {
+    @extend %font-inter-regular;
+    @include font($font7, #{($font9 - 1) / $font7}, 400, normal);
+    color: $color-dark-white-rgba;
+    margin-top: 80px;
+    @media screen and (min-width: ($tablet)) {
+      margin-top: 66px;
+    }
+    @media screen and (min-width: ($laptop)) {
+      margin-top: 72px;
+    }
+  }
+}

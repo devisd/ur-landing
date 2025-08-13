@@ -1,0 +1,29 @@
+@import './../../common/abstract';
+
+.proceed-mobile__wrapper {
+  position: relative;
+  overflow: hidden;
+  padding: 80px 20px;
+  width: 375px;
+  margin: 0 auto;
+  @media screen and (min-width: 385px) {
+    overflow: inherit;
+  }
+  .svg__blue,
+  .svg__green,
+  .svg__red {
+    position: absolute;
+  }
+  .svg__blue {
+    top: 12%;
+    left: 17%;
+  }
+  .svg__red {
+    top: 26%;
+    right: -6%;
+  }
+  .svg__green {
+    bottom: 17%;
+    left: 6%;
+  }
+}

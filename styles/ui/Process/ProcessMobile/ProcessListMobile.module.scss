@@ -1,0 +1,57 @@
+@import '../../../common/abstract';
+
+.swiper__wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.process__card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 15px;
+  width: 294px;
+  height: 294px;
+  border: 2px solid #242428;
+  border-radius: 20px;
+  opacity: 0.4;
+  cursor: pointer;
+ 
+  .process__top {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    .process__title {
+      width: 202px;
+      @extend %font-inter-semibold;
+      @include font($font10, #{$font12 / $font10}, 600, normal);
+      letter-spacing: -0.06em;
+      color: $color-primary;
+    }
+    .process__num {
+      @extend %font-inter-extra-bold;
+      @include font($font25, #{$font19 / $font25}, 800, normal);
+      letter-spacing: -0.06em;
+      color: $color-dark-blue;
+    }
+  }
+  .process__descr {
+    @extend %font-inter-regular;
+    @include font($font8, #{($font9 - 1) / $font8}, 400, normal);
+    color: $color-primary;
+    letter-spacing: -0.02em;
+  }
+}
+.process__card--active {
+  opacity: 1;
+}

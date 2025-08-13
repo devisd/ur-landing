@@ -1,0 +1,48 @@
+@import '../../common/abstract';
+
+.technology {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 80px 20px;
+  background-color: $color-light-blue;
+  @media screen and (min-width: ($tablet )) {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -ms-flex-pack: distribute;
+    justify-content: space-around;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+  }
+  @media screen and (min-width: $laptop) {
+    padding: 104px 84px;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+  .technology__heading {
+    display: inline-block;
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    letter-spacing: -0.06em;
+    color: $color-primary;
+    margin-bottom: 46px;
+    @media screen and (min-width: $laptop) {
+      @include font($font20, #{$font24 / $font20}, 600, normal);
+      margin-top: -20px;
+    }
+  }
+}

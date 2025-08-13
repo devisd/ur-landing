@@ -1,0 +1,147 @@
+@import '../../../common/abstract';
+
+.card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  border: 2px solid $color-primary;
+  border-radius: 20px;
+  width: 294px;
+  height: 294px;
+  padding: 15px;
+  margin: 0 auto;
+  cursor: pointer;
+  @extend %transition-middle;
+
+  &:hover {
+    -webkit-transform: scale(1.01);
+    -ms-transform: scale(1.01);
+    transform: scale(1.01);
+    @extend %transition-middle;
+  }
+  @media screen and (min-width: $laptop) {
+    position: relative;
+    border: 2px solid rgba(36, 36, 40, 0.1);
+    height: 550px;
+    width: 18%;
+    overflow: hidden;
+    -webkit-box-orient: inherit;
+    -webkit-box-direction: inherit;
+    -ms-flex-direction: inherit;
+    flex-direction: inherit;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    padding: 14px;
+    @media screen and (min-width: $desktop) {
+      width: 17%;
+      padding: 32px;
+    }
+  }
+  &:not(:last-child) {
+    margin-right: 16px;
+    @media screen and (min-width: $laptop) {
+      margin-right: 8px;
+    }
+  }
+  .card__top {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    @media screen and (min-width: $laptop) {
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: reverse;
+      -ms-flex-direction: column-reverse;
+      flex-direction: column-reverse;
+      -webkit-box-align: baseline;
+      -ms-flex-align: baseline;
+      align-items: baseline;
+    }
+    .card__title {
+      @extend %font-inter-semibold;
+      @include font($font10, #{$font12 / $font10}, 600, normal);
+      letter-spacing: -0.06em;
+      color: $color-primary;
+      display: inline-block;
+      width: 202px;
+      @media screen and (min-width: $laptop) {
+        width: auto;
+        @include font($font16, #{($font18 - 1) / $font16}, 600, normal);
+      }
+    }
+    .card__number {
+      @extend %font-inter-extra-bold;
+      @include font($font25, #{$font19 / $font25}, 800, normal);
+      letter-spacing: -0.06em;
+      @media screen and (min-width: $laptop) {
+        color: $color-middle-dark-rgba;
+        @include font($font20, #{($font20 + 2) / $font20}, 800, normal);
+        letter-spacing: -0.04em;
+      }
+    }
+  }
+  .card__bottom {
+    @media screen and (min-width: $laptop) {
+    }
+    .card__descr {
+      @extend %font-inter-regular;
+      @include font($font7, #{($font8 - 1) / $font7}, 400, normal);
+      color: $color-primary;
+      letter-spacing: -0.02em;
+      @media screen and (min-width: $laptop) {
+        position: absolute;
+        bottom: -195px;
+        left: 0;
+      }
+      @media screen and (min-width: $desktop) {
+        bottom: -165px;
+      }
+    }
+  }
+}
+.active {
+  border: 2px solid $color-primary;
+  width: 45%;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+  @media screen and (min-width: $desktop) {
+    width: 48%;
+  }
+  .card__top--active {
+    .card__number--active {
+      color: $color-dark-blue;
+      position: absolute;
+      top: 12px;
+      @media screen and (min-width: $desktop) {
+        top: 31px;
+      }
+    }
+  }
+  .card__bottom--active {
+    .card__descr--active {
+      @extend %font-inter-medium;
+      @include font($font10, #{($font12 - 1) / $font10}, 500, normal);
+      letter-spacing: -0.04em;
+      margin-top: 26px;
+      position: static;
+    }
+  }
+}

@@ -1,0 +1,107 @@
+@import '../common/abstract';
+
+.services {
+  padding: 156px 25px 82px;
+  .services__heading,
+  .services__btn {
+    display: none;
+  }
+  .services__title {
+    width: 330px;
+    letter-spacing: 0.01em;
+    text-align: center;
+    @media screen and (min-width: $laptop) {
+      width: auto;
+    }
+  }
+}
+.services__blue-title,
+.services__dark-title {
+  @media screen and (min-width: $laptop) {
+    border-radius: 20px;
+    margin: 0 20px;
+  }
+}
+.services__blue-title {
+  padding: 80px 28px;
+  background-color: $color-dark-blue;
+}
+.services__dark-title {
+  padding: 80px 28px;
+  background-color: $color-primary;
+  text-align: center;
+}
+.services__title {
+  @extend %font-inter-semibold;
+  @include font($font18, #{$font19 / $font18}, 600, normal);
+  letter-spacing: -0.06em;
+  color: $color-light;
+  text-align: center;
+  @media screen and (min-width: $laptop) {
+    @include font($font20, #{$font26 / $font20}, 600, normal);
+    letter-spacing: -0em;
+  }
+}
+
+.services__brief {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: left;
+  -ms-flex-align: left;
+  align-items: left;
+
+  @media screen and (min-width: $laptop) {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    padding: 60px 140px 60px 65px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 80px 170px 80px 85px;
+  }
+
+  .services-brief__title {
+    @extend %font-inter-semibold;
+    @include font($font17, #{($font18 + 5) / $font17}, 600, normal);
+    letter-spacing: -0.06em;
+    text-align: left;
+    color: $color-light;
+    padding-left: 10px;
+
+    @media screen and (min-width: $tablet) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      text-align: center;
+      padding: 0;
+    }
+
+    @media screen and (min-width: $laptop) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      width: 438px;
+      text-align: left;
+      margin: 0;
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font(($font23 - 1), #{$font27 / ($font23 - 1)}, 600, normal);
+      width: 638px;
+    }
+  }
+  .services__brief-contacts {
+    display: block;
+    text-align: left;
+  }
+}

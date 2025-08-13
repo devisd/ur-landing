@@ -1,0 +1,136 @@
+// Screen sizes
+$mobile: 375px;
+$tablet: 768px;
+$laptop: 1240px;
+$desktop: 1600px;
+
+// Constants /fonts colors/
+$color-primary: #242428;
+$color-light: #ffffff;
+$color-dark-blue: #2e58ee;
+
+// RGBA colors
+$color-white-rgba: rgba(255, 255, 255, 0.4);
+$color-dark-white-rgba: rgba(255, 255, 255, 0.25);
+$color-gray-rgba: rgba(0, 0, 0, 0.4);
+$color-dark-dark-rgba: rgba(36, 36, 40, 0.4);
+$color-middle-dark-rgba: rgba(36, 36, 40, 0.2);
+$color-middle-light-rgba: rgba(36, 36, 40, 0.1);
+$color-middle-blue-rgba: rgba(46, 88, 238, 0.4);
+$color-light-blue-rgba: rgba(46, 88, 238, 0.2);
+$color-ligth-gray-rgba: rgba(0, 0, 0, 0.1);
+
+// Box-shadow
+$box-shadow-first: rgba(20, 33, 60, 0.8);
+$box-shadow-second: rgba(0, 0, 0, 0.15);
+$box-shadow-third: rgba(0, 0, 0, 0.1);
+$box-shadow-fourth: rgba(20, 33, 60, 0.4);
+
+// Colors
+$color-blue: #1abcfe;
+$color-red: #ee2e31;
+$color-middle-red: #fa4953;
+$color-yellow: #ffae11;
+$color-green: #0eaf75;
+$color-light-gray: #f1f1f1;
+$color-middle-gray: #e3e3e3;
+$color-light-blue: #f1f4ff;
+$color-dark: #19191c;
+$color-pagination: #e5e5e5;
+$color-blue-shadow: #10a4dfa2;
+
+//Fonts sizes
+$font1: 2px;
+$font2: 4px;
+$font3: 6px;
+$font4: 8px;
+$font5: 10px;
+$font6: 12px;
+$font7: 14px;
+$font8: 16px;
+$font9: 18px;
+$font10: 20px;
+$font11: 22px;
+$font12: 24px;
+$font13: 26px;
+$font14: 28px;
+$font15: 30px;
+$font16: 32px;
+$font17: 34px;
+$font18: 36px;
+$font19: 44px;
+$font20: 64px;
+$font21: 72px;
+$font22: 80px;
+$font23: 97px;
+$font24: 90px;
+$font25: 40px;
+$font26: 77px;
+$font27: 116px;
+$font28: 48px;
+$font29: 60px;
+$font30: 40px;
+// Mixins
+
+@mixin font(
+  $size,
+  $ln-height: ($ln-height / $size),
+  $weight: normal,
+  $style: normal
+) {
+  font-size: $size;
+  line-height: $ln-height;
+  font-weight: $weight;
+  font-style: $style;
+}
+
+// Placeholders
+%transition {
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+%transition-slow {
+  -webkit-transition: all 0.1s ease-in-out;
+  -o-transition: all 0.1s ease-in-out;
+  transition: all 0.1s ease-in-out;
+}
+%transition-middle {
+  -webkit-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+}
+// Fonts
+// 300
+%font-inter-light {
+  font-family: 'InterLight', sans-serif;
+}
+
+// 400
+%font-inter-regular {
+  font-family: 'InterRegular', sans-serif;
+}
+
+// 500
+%font-inter-medium {
+  font-family: 'InterMedium', sans-serif;
+}
+
+// 600
+%font-inter-semibold {
+  font-family: 'InterSemiBold', sans-serif;
+}
+
+// 700
+%font-inter-bold {
+  font-family: 'InterBold', sans-serif;
+}
+
+// 800
+%font-inter-extra-bold {
+  font-family: 'InterExtraBold', sans-serif;
+}
+// 900
+%font-inter-black {
+  font-family: 'InterBlack', sans-serif;
+}

@@ -1,0 +1,76 @@
+@import './../../common/abstract';
+
+.join {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 100px 20px;
+  @media screen and (min-width: $laptop) {
+    padding: 117px;
+  }
+  .join__title {
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    letter-spacing: -0.05em;
+    color: $color-primary;
+    text-align: center;
+    margin-bottom: 82px;
+    @media screen and (min-width: $laptop) {
+      @include font($font20, #{$font26 / $font20}, 600, normal);
+      margin-bottom: 117px;
+    }
+  }
+  .join__list {
+    @media screen and (min-width: $laptop) {
+      margin-left: 30px;
+    }
+    .join__item {
+      letter-spacing: -0.06em;
+      color: $color-primary;
+      display: flex;
+      &:not(:last-child) {
+        margin-bottom: 72px;
+        @media screen and (min-width: $laptop) {
+          margin-bottom: 117px;
+        }
+      }
+      .join__right {
+        margin-right: 44px;
+        .join__num {
+          @extend %font-inter-semibold;
+          @include font($font25, #{$font28 / $font25}, 600, normal);
+        }
+      }
+      .join__left {
+        min-width: 247px;
+        .join__heading {
+          @extend %font-inter-bold;
+          @include font($font10, #{$font12 / $font10}, 700, normal);
+          margin-bottom: 20px;
+          @media screen and (min-width: $laptop) {
+            @include font(
+              ($font28 - 2),
+              #{$font29 / ($font28 - 2)},
+              600,
+              normal
+            );
+          }
+        }
+        .join__descr {
+          @extend %font-inter-regular;
+          @include font($font7, #{($font9 - 1) / $font7}, 400, normal);
+          @media screen and (min-width: $laptop) {
+            @include font($font13, #{($font18 - 1) / $font13}, 400, normal);
+          }
+        }
+      }
+    }
+  }
+}

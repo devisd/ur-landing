@@ -1,0 +1,26 @@
+@import './../../common/abstract';
+
+.proceed-desktop__wrapper {
+  position: relative;
+  max-width: 1240px;
+  padding: 160px 0px 190px;
+  margin: 0 auto;
+  .svg__blue,
+  .svg__green,
+  .svg__red {
+    position: absolute;
+  }
+  .svg__blue {
+    top: 10.5%;
+    left: 25%;
+  }
+  .svg__red {
+    margin-top: 45%;
+    margin-left: 19%;
+  }
+  .svg__green {
+    bottom: 18%;
+    left: 19%;
+    
+  }
+}

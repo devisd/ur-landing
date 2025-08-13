@@ -1,0 +1,79 @@
+@import '../../common/abstract';
+
+.process {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  padding: 80px 0 80px 20px;
+  @media screen and (min-width: $laptop) {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+  .process__top {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    @media screen and (min-width: $tablet) {
+      -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+      justify-content: center;
+    }
+    .process__heading {
+      display: inline-block;
+      @extend %font-inter-semibold;
+      @include font($font18, #{$font19 / $font18}, 600, normal);
+      letter-spacing: -0.06em;
+      color: $color-primary;
+      @media screen and (min-width: $tablet) {
+        margin-right: 45px;
+      }
+
+      @media screen and (min-width: $laptop) {
+        margin-right: 42px;
+        @include font($font20, #{$font26 / $font20}, 600, normal);
+        margin-top: -5px;
+      }
+    }
+    .process__btn {
+      padding: 7px 22px 8px;
+      border: 2px solid $color-primary;
+      border-radius: 52px;
+      @extend %font-inter-semibold;
+      @include font(($font8 - 1), #{$font9 / ($font8 - 1)}, 600, normal);
+      letter-spacing: -0.06em;
+      color: $color-primary;
+      text-align: center;
+      -webkit-transition: 700ms;
+      -o-transition: 700ms;
+      transition: 700ms;
+      margin-right: 20px;
+      &:hover {
+        border: 2px solid $color-light;
+        color: $color-light;
+        background-color: $color-primary;
+        -webkit-transition: 700ms;
+        -o-transition: 700ms;
+        transition: 700ms;
+      }
+      @media screen and (min-width: $laptop) {
+        padding: 8px 22px;
+        @include font($font8, #{$font10 / $font8}, 600, normal);
+        letter-spacing: -0.02em;
+      }
+    }
+  }
+  .process__bottom {
+  }
+}

@@ -1,0 +1,193 @@
+@import './common/abstract';
+
+.hero {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  width: 100%;
+  padding: 156px 0 82px;
+
+  background-color: $color-primary;
+
+  @media screen and (min-width: $desktop) {
+    padding: 176px 0 127px;
+  }
+
+  .hero__title {
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    letter-spacing: -0.06em;
+
+    color: $color-light;
+
+    @media screen and (min-width: $tablet) {
+      @include font($font20, #{$font22 / $font20}, 600, normal);
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font($font22, #{$font23 / $font22}, 600, normal);
+    }
+  }
+
+  .hero__descr {
+    margin: 0;
+    padding: 0;
+  }
+
+  .hero__btn {
+    display: none;
+  }
+}
+
+.career {
+  padding: 80px 20px;
+
+  @media screen and (min-width: $laptop) {
+    padding: 140px 20px 218px 20px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 200px 20px 278px 20px;
+  }
+
+  .career__title {
+    @extend %font-inter-semibold;
+    @include font($font18, #{$font19 / $font18}, 600, normal);
+    letter-spacing: -0.06em;
+    text-align: center;
+    color: $color-primary;
+
+    padding: 0 13px;
+    margin-bottom: 80px;
+
+    @media screen and (min-width: $tablet) {
+      padding: 0 54px 0 53px;
+      margin-bottom: 100px;
+      @include font($font15, #{($font17 + 4) / $font15}, 600, normal);
+    }
+
+    @media screen and (min-width: $laptop) {
+      padding: 0 184px 0 183px;
+      margin-bottom: 140px;
+    }
+
+    @media screen and (min-width: $desktop) {
+      padding: 0 264px 0 263px;
+      margin-bottom: 200px;
+      @include font(
+        ($font19 - 4),
+        #{($font19 + 4) / ($font19 - 4)},
+        600,
+        normal
+      );
+    }
+  }
+
+  .career__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .career__description {
+    @extend %font-inter-medium;
+    @include font($font10, #{$font12 / $font10}, 500, normal);
+    letter-spacing: -0.06em;
+    text-align: center;
+    color: $color-primary;
+
+    padding: 0 13px;
+    margin-top: 80px;
+
+    @media screen and (min-width: $tablet) {
+      padding: 0 54px 0 53px;
+      margin-top: 100px;
+      @include font($font12, #{($font15 - 1) / $font12}, 500, normal);
+    }
+
+    @media screen and (min-width: $laptop) {
+      padding: 0 174px 0 153px;
+      margin-top: 140px;
+    }
+
+    @media screen and (min-width: $desktop) {
+      padding: 0 274px 0 253px;
+      margin-top: 200px;
+      @include font($font12, #{($font15 - 1) / $font12}, 600, normal);
+    }
+  }
+}
+
+.brief {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: left;
+  -ms-flex-align: left;
+  align-items: left;
+
+  @media screen and (min-width: $laptop) {
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+
+    padding: 60px 140px 60px 65px;
+  }
+
+  @media screen and (min-width: $desktop) {
+    padding: 80px 170px 80px 85px;
+  }
+
+  .brief__heading {
+    @extend %font-inter-semibold;
+    @include font($font17, #{($font18 + 5) / $font17}, 600, normal);
+    letter-spacing: -0.06em;
+    text-align: left;
+    color: $color-light;
+    padding-left: 10px;
+
+    @media screen and (min-width: $tablet) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      text-align: center;
+      padding: 0;
+    }
+
+    @media screen and (min-width: $laptop) {
+      @include font(($font19 + 3), #{$font20 / ($font19 + 3)}, 600, normal);
+      width: 438px;
+      text-align: left;
+      margin: 0;
+    }
+
+    @media screen and (min-width: $desktop) {
+      @include font(($font23 - 1), #{$font27 / ($font23 - 1)}, 600, normal);
+      width: 638px;
+    }
+  }
+
+  .brief__contacts {
+    display: block;
+    text-align: left;
+  }
+}

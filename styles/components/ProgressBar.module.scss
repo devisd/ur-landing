@@ -1,0 +1,39 @@
+@import '../../styles/common/abstract';
+
+.card__progress {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: end;
+  -ms-flex-align: end;
+  align-items: flex-end;
+  background: $color-dark-white-rgba;
+
+  .progress-done {
+    background: $color-blue;
+    box-shadow: 0 3px 3px -5px $color-white-rgba,
+      0 2px 5px $color-dark-white-rgba;
+    border-radius: 20px;
+    color: $color-primary;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-transition: 1s ease 0.3s;
+    -o-transition: 1s ease 0.3s;
+    transition: 1s ease 0.3s;
+
+    height: 100%;
+    width: 0;
+    opacity: 0;
+  }
+}

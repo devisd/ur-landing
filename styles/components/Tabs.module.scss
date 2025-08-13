@@ -1,0 +1,53 @@
+@import '../common/abstract';
+
+.tabs {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.tabs__btn {
+  display: inline-block;
+  border: 2px solid $color-primary;
+  border-radius: 16px;
+  padding: 10px 16px;
+  background: transparent;
+  cursor: pointer;
+  @extend %font-inter-semibold;
+  @include font(($font8 - 1), #{$font9 / ($font8 - 1)}, 600, normal);
+  -webkit-transition-duration: 700ms;
+  -o-transition-duration: 700ms;
+  transition-duration: 700ms;
+
+  &:not(:last-child) {
+    margin-right: 14px;
+    @media screen and (min-width: $laptop) {
+      margin-right: 12px;
+    }
+  }
+  @media screen and (min-width: $laptop) {
+    @include font(($font10), #{$font12 / ($font10)}, 600, normal);
+    padding: 14px 32px;
+    border-radius: 20px;
+  }
+}
+
+.tabs__btn:hover,
+.tabs__btn:focus {
+  color: $color-light;
+  background: $color-dark-blue;
+  border: 2px solid $color-dark-blue;
+  -webkit-transition-duration: 700ms;
+  -o-transition-duration: 700ms;
+  transition-duration: 700ms;
+}
+
+.active {
+  color: $color-light;
+  background: $color-dark-blue;
+  border: 2px solid $color-dark-blue;
+}
